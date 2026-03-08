@@ -1,0 +1,206 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400&display=swap');
+
+:root {
+    --bg-cream: #FDFBF7;
+    --gold-leaf: #D4AF37;
+    --royal-charcoal: #2D2D2D;
+    --soft-champagne: #F1E5D1;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--bg-cream);
+    color: var(--royal-charcoal);
+    margin: 0;
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 1px;
+}
+
+/* Task 1: Fixed Navigation Bar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background: rgba(253, 251, 247, 0.95);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--soft-champagne);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--royal-charcoal);
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover { color: var(--gold-leaf); }
+
+
+footer {
+    background-color: var(--royal-charcoal);
+    color: var(--soft-champagne);
+    padding: 60px 8% 20px;
+    text-align: center;
+}
+
+.footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: var(--gold-leaf);
+}
+.
+
+@media (max-width: 600px) {
+    .whatsapp-float span {
+        display: none;
+    }
+    .whatsapp-float {
+        padding: 12px;
+        border-radius: 50%;
+    }
+}@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+
+.founder-section {
+    background-color: var(--soft-champagne);
+    padding: 80px 10%;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap; 
+}
+
+.founder-image {
+    flex: 1;
+    min-width: 300px;
+    position: relative;
+}
+
+.founder-image img {
+    width: 100%;
+    border-radius: 5px;
+    filter: sepia(20%); 
+}
+
+/* Decorative frame behind the image */
+.founder-image::after {
+    content: '';
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 100%;
+    height: 100%;
+    border: 1px solid var(--gold-leaf);
+    z-index: -1;
+}
+
+.founder-content {
+    flex: 1.5;
+    min-width: 300px;
+}
+
+.founder-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.founder-content p {
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+.signature {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.5rem;
+    color: var(--gold-leaf);
+    margin-top: 30px;
+}
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25d366; 
+    color: white;
+    
+    /* This creates the perfect oval shape without squishing */
+    padding: 12px 25px; 
+    border-radius: 50px;
+    
+    /* This centers the icon and text perfectly */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px; 
+    
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    z-index: 3000;
+    transition: all 0.3s ease;
+}
+
+.whatsapp-float img {
+    width: 24px;   /* Fixed width */
+    height: 24px;  /* Fixed height */
+    display: block;
+}
+
+.whatsapp-float:hover {
+    transform: translateY(-5px);
+    background-color: #1ebea5; /* Slightly darker on hover */
+}.contact-hero {
+    position: relative;
+    height: 80vh; /* Keeps the section large and open */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white; /* Make text white to contrast the dark overlay */
+    
+    /* Background Image */
+    background-image: url('body wave 13x4 wig.webp'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Optional: adds a "Parallax" royal effect */
+}
+
+/* The Overlay: This protects your text */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* Black at 60% opacity */
+    z-index: 1;
+}
+
+.contact-content {
+    position: relative;
+    z-index: 2; /* Put text above content*/
+    padding: 20px;
+}
+
+.contact-content h1 {
+    font-size: 4rem;
+    margin: 10px 0;
+    font-family: 'Playfair Display', serif;
+}

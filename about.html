@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>The Royal Menu | Your Highness</title>
+    <style>
+        
+        .menu-container {
+            max-width: 900px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .menu-category {
+            margin-bottom: 50px;
+        }
+
+        .menu-category h2 {
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: var(--gold-leaf);
+            border-bottom: 1px solid var(--soft-champagne);
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+        }
+
+        .item-name {
+            font-weight: 500;
+            flex: 1;
+            position: relative;
+        }
+
+        /* The dotted line between name and price */
+        .item-name::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 10px;
+            bottom: 5px;
+            border-bottom: 1px dotted #ccc;
+            margin-left: 105%; /* Adjust based on text length */
+            display: none; /* Keep it clean, or enable for retro luxury */
+        }
+
+        .price {
+            font-family: 'Playfair Display', serif;
+            font-weight: bold;
+            color: var(--royal-charcoal);
+        }
+
+        .service-description {
+            font-size: 0.75rem;
+            color: #888;
+            margin-top: -10px;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+
+        /* Image Gallery for Menu */
+        .menu-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 40px;
+        }
+
+        .menu-gallery img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 4px;
+            filter: grayscale(20%);
+            transition: 0.5s;
+        }
+
+        .menu-gallery img:hover {
+            filter: grayscale(0%);
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">YOUR HIGHNESS</div>
+        <ul class="nav-links">
+            <li><a href="index.html">The Palace</a></li>
+            <li><a href="about.html">Services</a></li>
+            <li><a href="contact.html">Inquiries</a></li>
+        </ul>
+    </nav>
+    <section class="founder-section">
+    <div class="founder-image">
+        <img src="gallery\the founder.jpeg" alt="The Founder of Your Highness">
+    </div>
+
+    <div class="founder-content">
+        <p style="text-transform: uppercase; letter-spacing: 3px; font-size: 0.7rem; color: var(--gold-leaf);">Behind the Crown</p>
+        <h2>The Vision of Your Highness</h2>
+        
+        <p>
+            "I believe that every woman carries a crown, but sometimes she just needs a little help polishing it. Your Highness Beauty Spa was born out of a passion for high-end aesthetics and the belief that luxury should be an everyday experience, not a rare occasion."
+        </p>
+        
+        <p>
+            Starting with a single wig install, my journey has been about mastering the art of the 'melt' and the science of the 'glow.' Today, we provide a sanctuary where you can step away from the world and reconnect with your inner royalty.
+        </p>
+
+        <div class="signature">
+            The Founder
+        </div>
+    </div>
+</section>
+
+<div class="menu-container">
+        
+        <div class="menu-category">
+            <h2>The Crown Collection</h2>
+            
+            <div class="menu-item">
+                <span class="item-name">Full Frontal Installation</span>
+                <span class="price">R 850</span>
+            </div>
+            <p class="service-description">Includes customization, braid down, and luxury styling.</p>
+
+            <div class="menu-item">
+                <span class="item-name">Wig Revamp & Treatment</span>
+                <span class="price">R 450</span>
+            </div>
+            <p class="service-description">Deep conditioning and restyling for your existing units.</p>
+
+            <div class="menu-item">
+                <span class="item-name">Glueless Unit Install</span>
+                <span class="price">R 600</span>
+            </div>
+        </div>
+
+        <div class="menu-category">
+            <h2>Royal Spa Rituals</h2>
+            
+            <div class="menu-item">
+                <span class="item-name">Full Leg Wax</span>
+                <span class="price">R 350</span>
+            </div>
+            <div class="menu-item">
+                <span class="item-name">Underarm Silk Wax</span>
+                <span class="price">R 120</span>
+            </div>
+            <div class="menu-item">
+                <span class="item-name">Signature Body Glow</span>
+                <span class="price">R 900</span>
+            </div>
+            <p class="service-description">Full body exfoliation and hydration treatment.</p>
+        </div>
+
+        <div class="menu-gallery">
+            <img src="gallery\32inch human hair.webp" alt="Long Straight Frontal">
+            <img src="gallery\bob install.jpg" alt="Spa Treatment">
+            <img src="gallery\full body spa.jpg" alt="Bob Install">
+            <img src="gallery\silk wax.jpg" alt="Curly Wig">
+        </div>
+        
+
+    </div>
+
+    <footer style="background: var(--royal-charcoal); color: var(--bg-cream); text-align: center; padding: 50px 0; margin-top: 100px;">
+        <p style="font-family: 'Playfair Display', serif; font-size: 1.5rem;">Your Highness Beauty Spa</p>
+        <p style="font-size: 0.7rem; letter-spacing: 2px; opacity: 0.6;">ELEGANCE • PRECISION • ROYALTY</p>
+    </footer>
+    <a href="https://wa.me/0677246902" class="whatsapp-float" target="_blank"></a>
+
+</a>
+</div>
+
+</a>
+
+    <span>Chat with Royalty</span>
+</a> 
+
+</body>
+</html>
